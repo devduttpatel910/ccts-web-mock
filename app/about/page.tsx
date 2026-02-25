@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Mail, Linkedin } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
@@ -25,6 +26,61 @@ export default function AboutPage() {
           turning industrial telemetry into bankable carbon assets.
         </p>
       </div>
+
+      <section className="mb-8 overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8">
+        <div className="relative grid gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-end">
+          <div className="relative mx-auto w-full max-w-md">
+            <div className="absolute -left-8 top-20 h-32 w-32 rounded-full bg-cyan/30 blur-3xl" />
+            <div className="absolute -right-8 bottom-14 h-28 w-28 rounded-full bg-lime/25 blur-3xl" />
+            <div className="relative overflow-hidden rounded-[2rem] border border-white/15 bg-gradient-to-b from-[#14386d] via-[#0b1f3b] to-[#163313] p-4 sm:p-6">
+              <div className="pointer-events-none absolute inset-0 opacity-35 [background-image:linear-gradient(rgba(148,163,184,0.18)_1px,transparent_1px),linear-gradient(90deg,rgba(148,163,184,0.16)_1px,transparent_1px)] [background-size:26px_26px]" />
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-ink/80 to-transparent" />
+              <Image
+                src="/devdutt-founder.png"
+                alt="Devdutt Patel, Founder and Lead Engineer"
+                width={864}
+                height={1184}
+                className="relative z-10 mx-auto h-auto w-full max-w-[360px] object-contain drop-shadow-[0_30px_40px_rgba(11,17,33,0.75)]"
+                priority
+              />
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            <Badge variant="lime" className="w-fit">
+              Founder Spotlight
+            </Badge>
+            <h2 className="text-2xl font-semibold text-white md:text-3xl">
+              Engineering-first execution for industrial carbon markets.
+            </h2>
+            <p className="max-w-xl text-sm text-slate-300 md:text-base">
+              From embedded firmware and PLC integrations to machine learning
+              calibration pipelines, DigiX is built by a founder with
+              full-stack hardware-to-compliance experience.
+            </p>
+            <div className="grid gap-3 sm:grid-cols-3">
+              <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
+                <p className="text-xs text-cyan/80">Core Track</p>
+                <p className="mt-1 text-sm font-semibold text-white">
+                  Mechatronics
+                </p>
+              </div>
+              <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
+                <p className="text-xs text-cyan/80">Build Focus</p>
+                <p className="mt-1 text-sm font-semibold text-white">
+                  Industrial IoT
+                </p>
+              </div>
+              <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
+                <p className="text-xs text-cyan/80">Outcome</p>
+                <p className="mt-1 text-sm font-semibold text-white">
+                  Audit-Ready MRV
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <div className="grid gap-6 md:grid-cols-[1.2fr_0.8fr]">
         <Card>
