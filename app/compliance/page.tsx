@@ -12,7 +12,7 @@ export default function CompliancePage() {
         </h1>
         <p className="mt-4 max-w-3xl text-lg text-slate-300">
           The national carbon market mandates measurable, reportable, and
-          verifiable (MRV) emissions data. CreditX delivers the telemetry,
+          verifiable (MRV) emissions data. DigiX delivers the telemetry,
           verification, and evidence trails regulators expect.
         </p>
       </div>
@@ -49,7 +49,7 @@ export default function CompliancePage() {
               issuance.
             </p>
             <p>
-              CreditX aligns plant operations with regulator-approved reporting
+              DigiX aligns plant operations with regulator-approved reporting
               timelines.
             </p>
           </CardContent>
@@ -76,7 +76,7 @@ export default function CompliancePage() {
       <div className="mt-10 grid gap-6 md:grid-cols-[1.2fr_0.8fr]">
         <Card className="bento">
           <CardHeader>
-            <CardTitle>How CreditX maps to compliance workflows</CardTitle>
+            <CardTitle>How DigiX maps to compliance workflows</CardTitle>
           </CardHeader>
           <CardContent className="text-sm text-slate-300 space-y-3">
             <ul className="space-y-2">
@@ -94,7 +94,7 @@ export default function CompliancePage() {
             Be audit-ready before the audit arrives.
           </h3>
           <p className="mt-3 text-sm text-slate-300">
-            CreditX gives compliance teams a single source of truth with
+            DigiX gives compliance teams a single source of truth with
             time-stamped telemetry and regulator-grade analytics.
           </p>
         </div>

@@ -10,7 +10,7 @@ export default function ProductsPage() {
           Hardware + AI that turns waste into auditable carbon assets.
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-slate-300">
-          CreditX instruments biogas and biochar facilities with rugged sensor
+          DigiX instruments biogas and biochar facilities with rugged sensor
           stacks, on-device intelligence, and CCTS-ready reporting.
         </p>
       </div>
@@ -94,7 +94,7 @@ export default function ProductsPage() {
             Plug into SCADA, export to CCTS.
           </h3>
           <p className="mt-3 text-sm text-slate-300">
-            CreditX bridges PLC signals, cloud verification, and regulatory
+            DigiX bridges PLC signals, cloud verification, and regulatory
             reporting so compliance teams can act with confidence.
           </p>
         </div>

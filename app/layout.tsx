@@ -25,9 +25,9 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CreditX — Decentralized Trust. Bankable Carbon Assets.",
+  title: "DigiX — Decentralized Trust. Bankable Carbon Assets.",
   description:
-    "CreditX delivers live dMRV, industrial IoT telemetry, and compliance-ready carbon assets for India's CCTS market.",
+    "DigiX delivers live dMRV, industrial IoT telemetry, and compliance-ready carbon assets for India's CCTS market.",
 };
 
 export default function RootLayout({

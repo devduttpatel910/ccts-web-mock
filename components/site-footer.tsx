@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Mail, Linkedin } from "lucide-react";
 
 const socialLinks = [
@@ -19,7 +20,16 @@ export function SiteFooter() {
     <footer className="border-t border-white/10 bg-ink/90">
       <div className="mx-auto grid w-full max-w-6xl gap-6 px-6 py-10 md:grid-cols-[1.5fr_1fr]">
         <div>
-          <p className="text-lg font-semibold text-white">CreditX</p>
+          <div className="flex items-center gap-3">
+            <Image
+              src="/digix-logo.png"
+              alt="DigiX logo"
+              width={52}
+              height={52}
+              className="rounded-xl border border-white/10"
+            />
+            <p className="text-lg font-semibold text-white">DigiX</p>
+          </div>
           <p className="mt-2 max-w-md text-sm text-slate-300">
             Decentralized Trust. Bankable Carbon Assets. Built to help Indian
             heavy industry meet CCTS mandates with verifiable, auditable, and
@@ -47,7 +57,7 @@ export function SiteFooter() {
             ))}
           </div>
           <p className="text-xs text-slate-500">
-            © {new Date().getFullYear()} CreditX. All rights reserved.
+            © {new Date().getFullYear()} DigiX. All rights reserved.
           </p>
         </div>
       </div>

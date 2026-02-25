@@ -21,7 +21,7 @@ export default function AboutPage() {
           Built by a founder who ships hardware, AI, and compliance.
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-slate-300">
-          CreditX is led by Devdutt Patel, a mechatronics engineer focused on
+          DigiX is led by Devdutt Patel, a mechatronics engineer focused on
           turning industrial telemetry into bankable carbon assets.
         </p>
       </div>

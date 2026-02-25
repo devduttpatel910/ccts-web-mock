@@ -15,7 +15,7 @@ export default function LoginPage() {
     event.preventDefault();
     setLoading(true);
     setTimeout(() => {
-      localStorage.setItem("creditx_auth", "true");
+      localStorage.setItem("digix_auth", "true");
       router.push("/dashboard");
     }, 600);
   };

@@ -29,7 +29,7 @@ export default function DashboardPage() {
 
   useEffect(() => {
     if (typeof window === "undefined") return;
-    const allowed = localStorage.getItem("creditx_auth") === "true";
+    const allowed = localStorage.getItem("digix_auth") === "true";
     setAuthorized(allowed);
   }, []);
 
@@ -87,7 +87,7 @@ export default function DashboardPage() {
             <Button
               variant="outline"
               onClick={() => {
-                localStorage.setItem("creditx_auth", "true");
+                localStorage.setItem("digix_auth", "true");
                 setAuthorized(true);
               }}
             >
@@ -107,7 +107,7 @@ export default function DashboardPage() {
           BIO_001 — Real-time methane + flow telemetry
         </h1>
         <p className="mt-3 max-w-2xl text-sm text-slate-300">
-          Streaming data refreshed every 3 seconds from the CreditX telemetry
+          Streaming data refreshed every 3 seconds from the DigiX telemetry
           simulator. Use this interface to export audit-ready packets.
         </p>
       </div>

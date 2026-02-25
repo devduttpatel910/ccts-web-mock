@@ -44,7 +44,7 @@ export default function HomePage() {
 
           <Card className="border-cyan/40 bg-cyan/5">
             <CardHeader>
-              <CardTitle>CreditX dMRV Stack</CardTitle>
+              <CardTitle>DigiX dMRV Stack</CardTitle>
             </CardHeader>
             <CardContent className="space-y-4 text-sm text-slate-200">
               <p>

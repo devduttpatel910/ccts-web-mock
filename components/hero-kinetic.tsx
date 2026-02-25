@@ -20,7 +20,7 @@ export function HeroKinetic() {
             transition={{ duration: 0.6, ease: "easeOut" }}
             className="text-4xl font-semibold tracking-tight text-white md:text-6xl"
           >
-            CreditX builds <span className="text-cyan">bankable</span> carbon
+            DigiX builds <span className="text-cyan">bankable</span> carbon
             assets with <span className="text-lime">live IoT proof</span>.
           </motion.h1>
           <motion.p
